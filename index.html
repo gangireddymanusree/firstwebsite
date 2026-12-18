@@ -1,20 +1,136 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-    <title>My First Website</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Personal Portfolio</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <h1>Welcome to My Website!</h1>
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">MyPortfolio</h2>
 
-    <p>Hello! I am learning website development.</p>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <button onclick="showMessage()">
-        Click Me
-    </button>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+
+        <div class="home-content">
+
+            <h1>Hello, I'm <span>Manu!</span></h1>
+
+            <h2>Computer Science Student</h2>
+
+            <p>
+                Welcome to my personal portfolio.
+                I am learning programming and web development.
+                I love creating new things using technology.
+            </p>
+
+            <a href="#about" class="btn">Explore More</a>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about" class="section">
+
+        <h2>About Me</h2>
+
+        <p>
+            I am a Computer Science Engineering student.
+            I am interested in programming, technology
+            and website development.
+            I enjoy learning new skills and building projects.
+        </p>
+
+    </section>
+
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+
+        <h2>My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Python</div>
+            <div class="skill">Java</div>
+            <div class="skill">C Programming</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+
+        <h2>My Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <h3>Portfolio Website</h3>
+                <p>A personal website created using HTML, CSS and JavaScript.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Student Management</h3>
+                <p>A project to manage student information.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Python Project</h3>
+                <p>A beginner project developed using Python.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+
+        <h2>Contact Me</h2>
+
+        <p>Thank you for visiting my website!</p>
+
+        <button onclick="showMessage()" class="btn">
+            Say Hello
+        </button>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 My Personal Portfolio. All Rights Reserved.</p>
+    </footer>
+
 
     <script src="script.js"></script>
 
